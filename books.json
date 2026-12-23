@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Virat Kohli Biography",
+    "author": "Vijay Lokapally",
+    "book_type": "normal",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 2,
+    "title": "MS Dhoni - The Untold Story",
+    "author": "Rajkumar Sharma",
+    "book_type": "normal",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 3,
+    "title": "Python Programming",
+    "author": "Guido Van Rossum",
+    "book_type": "normal",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 4,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "book_type": "normal",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 5,
+    "title": "Oxford English Dictionary",
+    "author": "Oxford University",
+    "book_type": "reference",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 6,
+    "title": "Encyclopedia Britannica",
+    "author": "Britannica Editors",
+    "book_type": "reference",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 7,
+    "title": "World Atlas - Geography Reference",
+    "author": "National Geographic",
+    "book_type": "reference",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 8,
+    "title": "The Rare Manuscript Collection",
+    "author": "National Archives",
+    "book_type": "rare",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 9,
+    "title": "Ancient Palm Leaf Manuscripts",
+    "author": "Telangana State Library",
+    "book_type": "rare",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  },
+  {
+    "id": 10,
+    "title": "First Edition - Maha Bharatham",
+    "author": "Vyasa",
+    "book_type": "rare",
+    "available": true,
+    "issued_to": "",
+    "due_date": ""
+  }
+]
